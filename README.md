@@ -276,7 +276,7 @@ The custom API can be configured to not use external APIs, drop the request if t
 |---|---|
 | ![External API scraping](docs/images/grid-list-layout-example.png) | ![Custom API scraping](docs/images/grid-list-layout-custom-icon-scraper-example.png) |
 
-The local scraping API was able to fetch some icons that the external API.
+The local scraping API was able to fetch some icons that the external API couldn't due to local access limitations.
 
 ### CSS (`custom.css`)
 
